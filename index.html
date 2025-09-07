@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+    <title>Portfolio</title>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css" />
+    <script src="https://kit.fontawesome.com/a076d05399.js" crossorigin="anonymous"></script>
+</head>
+<body>
+
+    <!-- Hero Section -->
+    <div class="hero">
+        <img src="Bckgrnd.jpeg" alt="background" class="background-img">
+        <div class="overlay"></div>
+        <div class="profile glass">
+            <img src="Intro.jpeg" alt="My Photo" class="my-photo">
+            <h1>Samruddhi Dhoke</h1>
+            <p>Web Developer</p>
+            <div class="social-icons">
+                <a href="https://linkedin.com" target="_blank"><i class="fab fa-linkedin"></i></a>
+                <a href="https://leetcode.com" target="_blank"><i class="fas fa-code"></i></a>
+                <a href="https://github.com" target="_blank"><i class="fab fa-github"></i></a>
+                <a href="mailto:youremail@example.com"><i class="fas fa-envelope"></i></a>
+                <a href="tel:+1234567890"><i class="fas fa-phone"></i></a>
+            </div>
+        </div>
+    </div>
+
+    <!-- Episodes Section -->
+    <section class="episodes glass">
+        <div class="episode-card" data-target="introduction">
+            <img src="education.jpeg" alt="Education">
+            <div class="episode-text">Education</div>
+        </div>
+        <div class="episode-card" data-target="skills">
+            <img src="skillls.jpg" alt="Skills">
+            <div class="episode-text">Skills</div>
+        </div>
+        <div class="episode-card" data-target="experience">
+            <img src="exp.jpg" alt="Experience">
+            <div class="episode-text">Experience</div>
+        </div>
+        <div class="episode-card" data-target="projects">
+            <img src="project.jpg" alt="Projects">
+            <div class="episode-text">Projects</div>
+        </div>
+        <div class="episode-card" data-target="resume">
+            <img src="resume.jpg" alt="Resume">
+            <div class="episode-text">Resume</div>
+        </div>
+        <div class="episode-card" data-target="contact">
+            <img src="contacts.jpg" alt="Contact">
+            <div class="episode-text">Contact</div>
+        </div>
+    </section>
+
+    <!-- Content Sections -->
+    <section id="education" class="content-section vertical glass">
+        <h2>Education</h2>
+        <ul>
+            <li>JSPM's Jayawantrao Sawant College of Engineering , Pune.&nbsp;&nbsp;&nbsp;[8.03 SGPA]<p>(2023 - 2027)</p> </li> 
+            <li>Hari Kissan Maloo Junior College , Amravati.&nbsp;&nbsp;&nbsp;[64 %]<p>(2021 - 2023)</p></li>
+            <li>New Golden English High School , Amravati.&nbsp;&nbsp;&nbsp;[96.20 ]<p>( 2011 - 2021) </p></li>
+        </ul>
+        
+    </section>
+
+    <section id="skills" class="content-section vertical glass">
+        <h2>Skills</h2>
+        <ul>
+            <li>HTML, CSS, JavaScript</li>
+            <li>React, Node.js</li>
+            <li>Python, C++</li>
+            <li>Problem Solving & Data Structures</li>
+            <li>Git & Version Control</li>
+        </ul>
+    </section>
+
+    <section id="experience" class="content-section vertical glass">
+    <h2>Experience</h2>
+    <div class="experience-grid">
+        <div class="experience-card">
+            <img src="skillcraft.jpg" alt="Experience 1">
+            <div class="experience-info">
+                <h3>Frontend Developer Intern at Skillcraft</h3>
+                <p>Worked on building responsive web interfaces using HTML ,CSS ,JavaScript and React.</p>
+            </div>
+        </div>
+        <div class="experience-card">
+            <img src="codseft.jpg" alt="Experience 2">
+            <div class="experience-info">
+                <h3>Frontend Developer Intern at Codsoft</h3>
+                <p>Designed interactive  responsive webinterfaces using HTML ,CSS ,JavaScript and React..</p>
+            </div>
+        </div>
+    </div>
+</section>
+
+
+   <section id="projects" class="content-section vertical glass">
+    <h2>Projects</h2>
+    <div class="projects-grid">
+        <div class="project-card floating">
+            <img src="taskmanager.jpg" alt="Project 1">
+            <h3>Task Manager</h3>
+            <p>Responsive task management tool with filters and collaboration, built with HTML, CSS, and JavaScript.</p>
+            <a href="https://advanced-to-do-sage.vercel.app/" target="_blank"><b>View Project</b></a>
+        </div>
+        <div class="project-card floating">
+            <img src="portfolio.jpeg" alt="Project 2">
+            <h3>Portfolio</h3>
+            <p>Responsive site with modern design, interactive links, and resume showcase.</p>
+            <a href="https://your-vercel-link2.vercel.app" target="_blank"><b>View Project</b></a>
+        </div>
+        <div class="project-card floating">
+            <img src="budget.jpg" alt="Project 3">
+            <h3>Budget Tracker Web App</h3>
+            <p>Responsive app with Firebase for expense tracking and user authentication.</p>
+            <a href="https://budget-manager-wheat.vercel.app/" target="_blank"><b>View Project</b></a>
+        </div>
+    </div>
+</section>
+
+
+    <section id="resume" class="content-section vertical glass">
+        <h2>Resume</h2>
+        <a href="Samruddhi_Dhoke_resume - Google Docs.pdf" target="_blank" class="resume-btn">Download Resume</a>
+    </section>
+
+    <section id="contact" class="content-section vertical glass">
+        <h2>Contact Me</h2>
+        <form id="contact-form">
+            <input type="text" name="name" placeholder="Your Name" required>
+            <input type="email" name="email" placeholder="Your Email" required>
+            <textarea name="message" placeholder="Message" rows="5" required></textarea>
+            <button type="submit">Send</button>
+        </form>
+        <p id="form-response"></p>
+    </section>
+
+    <script src="script.js"></script>
+</body>
+</html>
+
